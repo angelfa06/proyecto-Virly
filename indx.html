@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cuaderno del Local - localStorage</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <h1>
+    <img src="Logo.jpeg" alt="Logo" class="logo">
+  </h1>
+
+  <div class="container">
+    <div class="clientes">
+      <h2>Clientes</h2>
+      <input type="text" id="buscarCliente" placeholder="Buscar cliente..." />
+      <ul id="listaClientes"></ul>
+
+      <div class="formulario">
+        <input type="text" id="nombreCliente" placeholder="Nombre del cliente" />
+        <button id="agregarCliente">Agregar</button>
+      </div>
+    </div>
+
+    <div class="detalle">
+      <h2 id="nombreSeleccionado">Selecciona un cliente</h2>
+
+      <div id="resumen" class="oculto">
+        <p>Total: <span id="totalCliente">$0</span></p>
+        <input type="number" id="pagoParcial" placeholder="Monto a pagar" />
+        <button id="btnPagar">Pagar parte</button>
+        <button id="btnPagarTodo">Pagar todo</button>
+      </div>
+
+      <ul id="listaProductos"></ul>
+
+      <h3>Historial de pagos</h3>
+      <button id="btnReiniciarHistorial" class="btn-reiniciar-historial">🗑️ Limpiar historial</button>
+      <ul id="listaPagos"></ul>
+
+      <div id="formProducto" class="oculto">
+        <input type="text" id="descripcion" placeholder="Descripción" />
+        <input type="number" id="monto" placeholder="Monto" />
+        <button id="agregarProducto">Agregar producto</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
